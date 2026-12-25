@@ -1,145 +1,372 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bryant Phanvong</title>
-<meta name="description" content="Bryant Phanvong is an aspiring software engineer in Renton, WA who builds websites and AI automations and shoots photos.">
-<meta property="og:title" content="Bryant Phanvong">
-<meta property="og:description" content="Aspiring software engineer in Renton, WA. Drag the sun down.">
-<meta property="og:image" content="https://bryantphanvong11.github.io/assets/dusk-wide.jpg">
-<meta name="theme-color" content="#d6d8e4">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23221c28'/%3E%3Cpath d='M23 5C6 8 6 15 13 19s10 5 13 13' fill='none' stroke='%23e3b021' stroke-width='5'/%3E%3C/svg%3E">
-<link rel="preload" href="assets/damion.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-<a class="skip" href="#about">Skip to content</a>
+    <meta charset="UTF-8">
+    <title>Portfolio Website</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<header class="nav">
-  <a class="mark" href="#home" aria-label="Bryant Phanvong, back to top">Bryant</a>
-  <nav aria-label="Main">
-    <a href="#about">About</a>
-    <a href="#debug">Debug</a>
-    <a href="#work">Work</a>
-    <a href="#contact">Contact</a>
-  </nav>
-  <button class="flip" type="button" aria-pressed="false"><i aria-hidden="true"></i><span>Night</span></button>
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!--link instagram and linked in icons-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</script>
+
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        <img src="images/cocosign.png" alt="Top Logo" class="logo-img">
+    </div>
+    <nav>
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About Me</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#resume" class="nav-link">Resume</a>
+        <a href="#contact" class="nav-link">Contact</a>
+    </nav>
 </header>
 
-<main>
 <section id="home" class="hero">
-  <div class="scene" id="scene">
-    <picture>
-      <source media="(max-aspect-ratio: 1/1)" srcset="assets/dusk-tall.jpg">
-      <img src="assets/dusk-wide.jpg" alt="A white Lexus parked outside a sushi restaurant at dusk" fetchpriority="high">
-    </picture>
-    <canvas id="light" aria-hidden="true"></canvas>
-  </div>
+    <div class="hero-content">
 
-  <div class="hero-top">
-    <h1>Bryant <span>Phanvong</span></h1>
-    <p>Aspiring software engineer in Renton, Washington. I build websites and AI&nbsp;automations, and I take photos.</p>
-  </div>
+        <img src="images/bprofile.jpg" alt="Bryant Profile Picture" class="hero-img">
 
-  <div class="dial">
-    <label for="time">Drag the sun down</label>
-    <input id="time" type="range" min="0" max="1000" value="0" aria-valuetext="Dusk">
-    <div class="dial-ends"><span>Dusk</span><button id="flash" type="button">Flash the headlights</button><span>8:25 PM</span></div>
-  </div>
-</section>
+        <div class="hero-text">
+            <h1>Bryant Phanvong</h1>
 
-<section id="about" class="about wrap">
-  <figure>
-    <img src="assets/portrait.jpg" width="1080" height="1200" loading="lazy" alt="Bryant in a dark suit and glasses, standing on a lakeside pier">
-  </figure>
-  <div class="about-copy">
-    <h2 id="hello" aria-live="polite">Hi, I’m Bryant.</h2>
-    <div class="langs" role="group" aria-label="Greeting language">
-      <button type="button" aria-pressed="true" data-lang="en" data-say="Hi, I’m Bryant.">English</button>
-      <button type="button" aria-pressed="false" data-lang="vi" data-say="Xin chào, mình là Bryant.">Tiếng Việt</button>
-      <button type="button" aria-pressed="false" data-lang="yue-Hant" data-say="你好，我係 Bryant。">廣東話</button>
+            <h3 class="hero-subtitle">
+                Bellevue College | Future Computer Science Major
+            </h3>
+
+            <p class="hero-description">
+                Motivated aspiring software engineer focused on building real-world
+                applications and AI-driven solutions.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn">My Projects</a>
+
+                <a href="https://www.instagram.com/nvm.bryant/"
+                target="_blank"
+                class="btn instagram-btn">
+                <i class="fa-brands fa-instagram"></i> Instagram
+                </a>
+
+                <a href="https://www.linkedin.com/in/bryant-phanvong-54662335a/"
+                target="_blank"
+                class="btn linkedin-btn">
+                <i class="fa-brands fa-linkedin"></i> LinkedIn
+                </a>
+            </div>
+
+        </div>
+
     </div>
-    <p class="lead">I like building things that solve a real problem, and lately that means websites and AI&nbsp;automation.</p>
-    <p>I’ve put more than 80 volunteer hours into AI development for a nonprofit, and I research automation and web development on my own time. I’m also secretary of the Chinese Student Union. As a freelance photographer, I made $1,000 in sales in five months.</p>
-    <p>Away from a keyboard, it’s cars and home projects.</p>
-  </div>
 </section>
 
-<section id="debug" class="debug">
-  <div class="wrap debug-grid">
-    <div class="debug-copy">
-      <h2>One line is broken. Click it.</h2>
-      <p>I taught code camps for ages 7 to 14, and a lot of that was hunting bugs in JavaScript, C# and Python. Here’s one in each.</p>
-      <div class="tabs" role="group" aria-label="Choose a language"></div>
+<section id="about">
+    <div class="about-container">
+
+        <!-- LEFT SIDE (TEXT) -->
+        <div class="about-text">
+            <h2>About Me</h2>
+
+                <p class="about-intro">
+                    Highly motivated and determined to succeed as a future software and website engineer with a consistent work ethic and drive for excellence.
+                </p>
+
+            <ul class="about-list">
+                <li>Strong organizational and multitasking skills</li>
+                <li>Thrives under pressure through communication and leadership</li>
+                <li>Team-oriented with a growth mindset</li>
+                <li>Committed to exceeding expectations and achieving milestones</li>
+            </ul>
+
+        <p class="about-interests">
+            <strong>Interests:</strong> Cars, AI development, Home Projects, and AI applications solving real-world problems. 
+            Strive to obtain 1 million in investments by 25 years old. 
+        </p>
+            <ul class="about-list">
+                <li>Secretary for CSU (Chinese Student Union)</li>
+                <li>Freelance Photographer $1000 in sales from 5 months</li>
+                <li>80+ volunteer hours of AI development for Non-profit</li>
+                <li>Independent research on AI automation and web development</li>
+            </ul>
+
+
+        </div>
+
+        <!-- RIGHT SIDE (IMAGES) -->
+        <div class="about-images">
+            <img src="images/IMG_4091.jpg" alt="About image 1" class="about-img">
+            <img src="images/IMG_4246.jpg" alt="About image 2" class="about-img">
+        </div>
+
+
     </div>
-    <div class="editor">
-      <p class="goal" id="goal"></p>
-      <ol class="code" id="code"></ol>
-      <div class="verdict" id="verdict" aria-live="polite"></div>
+</section>
+
+<!--PROJECTS SECTION-->
+
+<section id="projects">
+
+    <h2 class="section-title">My Projects</h2>
+
+    <!-- FILTER BUTTONS -->
+    <div class="project-filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web Design</button>
+        <button class="filter-btn" data-filter="app">Applications</button>
+        <button class="filter-btn" data-filter="dev">Web Development</button>
     </div>
-  </div>
-</section>
 
-<section id="work" class="work wrap">
-  <div class="work-copy">
-    <h2>Calculator</h2>
-    <p class="lead">The first project I put on this site, written in plain HTML, CSS and JavaScript.</p>
-    <p>This is the real thing running in the page, so go ahead and use it.</p>
-    <a class="btn" href="projects/calculator/index.html" target="_blank" rel="noopener">Open it full size</a>
-  </div>
-  <div class="calc"><iframe src="projects/calculator/index.html" title="Bryant’s calculator, running live" loading="lazy" scrolling="no"></iframe></div>
-</section>
+    <!-- PROJECT GRID -->
+    <div class="projects-grid">
 
-<section id="experience" class="exp wrap">
-  <div class="exp-head">
-    <h2>Where I’ve worked</h2>
-    <a class="btn" href="images/Bryant%20Corp%20Resume.pdf" target="_blank" rel="noopener">View résumé (PDF)</a>
-  </div>
-  <ul class="jobs">
-    <li><h3>Swim instructor</h3><p>YMCA. I teach swimming and water safety to all ages, and adjust lesson plans to each swimmer. CPR certified.</p><span>Nov 2024 to present</span></li>
-    <li><h3>Code instructor</h3><p>Led code camps and taught programming from the basics to advanced concepts. Helped raise company retention by 30%.</p><span>Apr 2023 to 2025</span></li>
-    <li><h3>Food runner and busser</h3><p>Kept the kitchen and the front of house talking during peak service, and covered the order system when servers were tied up.</p><span>Jun 2023 to 2025</span></li>
-    <li><h3>Bellevue College</h3><p>Associate degree, computer science track.</p><span>June 2026</span></li>
-  </ul>
-</section>
+        <!-- PROJECT CARD -->
+        <div class="project-card" data-category="web">
+            <a href="projects/calculator/index.html" target="_blank">
+                <img src="images/IMG_4091.jpg" alt="Calculator">
+                <div class="project-info">
+                    <h3>Calculator</h3>
+                    <p>Web Design</p>
+                </div>
+            </a>
+        </div>
 
-<section id="million" class="million">
-  <div class="wrap">
-    <h2>My goal is $1 million invested by 25. Try the math.</h2>
-    <div class="sum">
-      <output id="total" for="monthly years rate">$0</output>
-      <p id="gap"></p>
+
+        <div class="project-card" data-category="dev">
+            <img src="images/IMG_4246.jpg" alt="Project 2">
+            <div class="project-info">
+                <h3>AI Portfolio App</h3>
+                <p>Web Development</p>
+            </div>
+        </div>
+
+        <div class="project-card" data-category="app">
+            <img src="project3.jpg" alt="Project 3">
+            <div class="project-info">
+                <h3>Automation Tool</h3>
+                <p>Application</p>
+            </div>
+        </div>
+
+        <div class="project-card" data-category="web">
+            <img src="project3.jpg" alt="Project 4">
+            <div class="project-info">
+                <h3>Automation Tool</h3>
+                <p>Application</p>
+            </div>
+        </div>
+
+        <div class="project-card" data-category="dev">
+            <img src="project3.jpg" alt="Project 5">
+            <div class="project-info">
+                <h3>Automation Tool</h3>
+                <p>Application</p>
+            </div>
+        </div>
+
+        <div class="project-card" data-category="app">
+            <img src="project3.jpg" alt="Project 6">
+            <div class="project-info">
+                <h3>Automation Tool</h3>
+                <p>Application</p>
+            </div>
+        </div>
+
     </div>
-    <div class="knobs">
-      <label>Invested each month <b id="monthly-v"></b><input id="monthly" type="range" min="100" max="20000" step="100" value="1500"></label>
-      <label>Years to grow <b id="years-v"></b><input id="years" type="range" min="1" max="15" value="5"></label>
-      <label>Yearly return <b id="rate-v"></b><input id="rate" type="range" min="0" max="15" step="0.5" value="8"></label>
+
+</section>
+
+
+<!--Resume Section-->
+<section id="resume">
+
+    <h2>Resume</h2>
+
+    <!-- ===== Education ===== -->
+    <h3>Education</h3>
+    <p><strong>Bellevue College</strong> — Future Computer Science Major</p>
+
+    <!-- ===== Experience ===== -->
+    <h3>Experience</h3>
+    <ul>
+        <li><strong>Secretary</strong> — Chinese Student Union (CSU)</li>
+        <li><strong>Freelance Photographer</strong> — $1000 in sales over 5 months</li>
+        <li><strong>AI Development Volunteer</strong> — 80+ hours for Non-Profit</li>
+        <li><strong>Independent Research</strong> — AI automation & web development</li>
+    </ul>
+
+    <!-- ===== Skills Section ===== -->
+    <h3>Skills</h3>
+
+    <div class="skills-container">
+
+        <div class="skill-box">
+            <div class="skill-title">
+                <span>HTML & CSS</span>
+                <span>85%</span>
+            </div>
+            <div class="skill-bar">
+                <div class="skill-fill" style="width: 85%;"></div>
+            </div>
+        </div>
+
+        <div class="skill-box">
+            <div class="skill-title">
+                <span>JavaScript</span>
+                <span>60%</span>
+            </div>
+            <div class="skill-bar">
+                <div class="skill-fill" style="width: 60%;"></div>
+            </div>
+        </div>
+
+        <div class="skill-box">
+            <div class="skill-title">
+                <span>AI Automation</span>
+                <span>75%</span>
+            </div>
+            <div class="skill-bar">
+                <div class="skill-fill" style="width: 75%;"></div>
+            </div>
+        </div>
+
+        <div class="skill-box">
+            <div class="skill-title">
+                <span>Leadership & Communication</span>
+                <span>90%</span>
+            </div>
+            <div class="skill-bar">
+                <div class="skill-fill" style="width: 90%;"></div>
+            </div>
+        </div>
+
     </div>
-    <p class="fine">Starts from $0 and compounds monthly at a steady rate, which real markets never do. Not financial advice.</p>
-  </div>
+
+    <!-- ===== Download Button ===== -->
+    <a href="images/Bryant Corp Resume.pdf" target="_blank">
+        <button style="margin-top:30px;">Preview Resume</button>
+    </a>
+
 </section>
 
-<section id="contact" class="contact wrap">
-  <div>
-    <h2>Got a project, or a car that needs photos?</h2>
-    <p class="links">
-      <a href="https://www.linkedin.com/in/bryant-phanvong-54662335a/" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="https://www.instagram.com/nvm.bryant/" target="_blank" rel="noopener">Instagram</a>
-    </p>
-  </div>
-  <form id="contactForm">
-    <label>Your name<input type="text" name="name" autocomplete="name" required></label>
-    <label>Message<textarea name="message" rows="5" required></textarea></label>
-    <button class="btn solid" type="submit">Write the email</button>
-    <p class="fine" id="form-note" aria-live="polite">Opens in your email app, ready to send.</p>
-  </form>
+<!-- ===== Skill Bar Animation Script ===== -->
+<script>
+    window.addEventListener("load", () => {
+        document.querySelectorAll(".skill-fill").forEach(bar => {
+            let width = bar.style.width;
+            bar.style.width = "0";
+            setTimeout(() => {
+                bar.style.width = width;
+            }, 200);
+        });
+    });
+</script>
+
+
+<!--Contact Page-->
+<section id="contact">
+    <div class="contact-wrapper">
+        <h2>Contact Me</h2>
+
+        <!-- Map Container -->
+        <div class="map-container">
+            <div id="map"></div>
+        </div>
+
+        <form id="contactForm" class="contact-form">
+            <div class="input-group">
+                <input type="text" name="name" id="name" required>
+                <label>Your Name</label>
+            </div>
+
+            <div class="input-group">
+                <input type="email" name="email" id="email" required>
+                <label>Your Email</label>
+            </div>
+
+            <div class="input-group">
+                <textarea name="message" id="message" rows="5" required></textarea>
+                <label>Your Message</label>
+            </div>
+
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </div>
 </section>
-</main>
 
-<footer class="wrap"><span>© 2026 Bryant Phanvong</span><a href="#home">Back to the parking lot</a></footer>
+<!-- Apple MapKit JS -->
+<script src="https://cdn.apple-mapkit.com/mk/5.x.x/mapkit.core.js"
+        crossorigin async
+        data-callback="initMapKit"
+        data-libraries="map"
+        data-token="YOUR_TOKEN_HERE">
+</script>
 
+<script type="module">
+const setupMapKitJs = async() => {
+    if (!window.mapkit || window.mapkit.loadedLibraries.length === 0) {
+        await new Promise(resolve => { window.initMapKit = resolve });
+        delete window.initMapKit;
+    }
+};
+
+const main = async() => {
+    await setupMapKitJs();
+
+    // Renton, WA coordinates
+    const rentonRegion = new mapkit.CoordinateRegion(
+        new mapkit.Coordinate(47.4829, -122.2171),
+        new mapkit.CoordinateSpan(0.05, 0.05)
+    );
+
+    // Create MapKit map in the "map" div
+    const map = new mapkit.Map("map");
+    map.region = rentonRegion;
+
+    // Add a marker/pin for Renton
+    const annotation = new mapkit.MarkerAnnotation(
+        new mapkit.Coordinate(47.4829, -122.2171),
+        { title: "Renton, WA" }
+    );
+    map.addAnnotation(annotation);
+};
+
+main();
+</script>
+
+<footer>
+    © 2026 Bryant Phanvong. All Rights Reserved.
+</footer>
+
+<!-- Link JavaScript -->
 <script src="script.js"></script>
+<!--Sorts projects By Category-->
+<script>  
+const buttons = document.querySelectorAll(".filter-btn");
+const cards = document.querySelectorAll(".project-card");
+buttons.forEach(button => {
+    button.addEventListener("click", () => {
+
+        document.querySelector(".filter-btn.active").classList.remove("active");
+        button.classList.add("active");
+
+        const filter = button.getAttribute("data-filter");
+
+        cards.forEach(card => {
+            if (filter === "all" || card.dataset.category === filter) {
+                card.style.display = "block";
+            } else {
+                card.style.display = "none";
+            }
+        });
+    });
+});
+</script>
+
 </body>
 </html>
