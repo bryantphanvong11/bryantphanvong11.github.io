@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bryantphanvong11.github.io/bryant-phanvong/sitemap.xml
